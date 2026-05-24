@@ -1,0 +1,23 @@
+[project]
+name = "runlog"
+version = "0.1.0"
+description = "Lightweight experiment-run logger with per-run output directories and metadata capture."
+readme = "README.md"
+authors = [
+    { name = "Koby Lewis", email = "kobyjlewis@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pyyaml>=6.0",
+    "reacton>=1.9",
+    "ipywidgets>=8.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.8.17,<0.9.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pyright>=1.1.409",
+]
